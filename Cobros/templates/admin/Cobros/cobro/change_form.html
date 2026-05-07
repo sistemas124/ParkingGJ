@@ -1,0 +1,13 @@
+{% extends "admin/change_form.html" %}
+{% load i18n %}
+
+{% block object-tools-items %}
+    {{ block.super }}
+    {% if show_calculate_total %}
+        <li>
+            <button type="submit" form="change_form" name="_calculate_total" class="button" style="margin-left:0.5rem;">
+                {% trans "Calcular pago" %}
+            </button>
+        </li>
+    {% endif %}
+{% endblock %}
